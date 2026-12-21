@@ -1446,7 +1446,7 @@
         "MoonshotAI/Kimi-Vendor-Verifier": {
           "forks": 44,
           "pushed_at": "2026-12-06T14:52:41Z",
-          "stars": 223
+          "stars": 224
         },
         "MoonshotAI/MoonEP": {
           "forks": 155,
@@ -1459,9 +1459,9 @@
           "stars": 1031
         },
         "MoonshotAI/kimi-code": {
-          "forks": 1470,
-          "pushed_at": "2026-12-21T06:02:57Z",
-          "stars": 8467
+          "forks": 1471,
+          "pushed_at": "2026-12-21T11:58:56Z",
+          "stars": 8469
         }
       }
     }
