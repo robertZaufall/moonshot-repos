@@ -1584,6 +1584,36 @@
           "stars": 8490
         }
       }
+    },
+    {
+      "date": "2026-12-26",
+      "repos": {
+        "MoonshotAI/FlashKDA": {
+          "forks": 138,
+          "pushed_at": "2026-11-16T07:02:17Z",
+          "stars": 1304
+        },
+        "MoonshotAI/Kimi-Vendor-Verifier": {
+          "forks": 45,
+          "pushed_at": "2026-12-06T14:52:41Z",
+          "stars": 225
+        },
+        "MoonshotAI/MoonEP": {
+          "forks": 156,
+          "pushed_at": "2026-10-12T09:18:17Z",
+          "stars": 1231
+        },
+        "MoonshotAI/checkpoint-engine": {
+          "forks": 122,
+          "pushed_at": "2026-10-22T05:10:16Z",
+          "stars": 1032
+        },
+        "MoonshotAI/kimi-code": {
+          "forks": 1471,
+          "pushed_at": "2026-12-26T05:51:49Z",
+          "stars": 8495
+        }
+      }
     }
   ]
 }
